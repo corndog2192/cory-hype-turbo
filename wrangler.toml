@@ -17,3 +17,11 @@ invocation_logs = true
 [[services]]
 binding = "KALSHI_DATA"
 service = "hype-paper-terminal"
+
+[[durable_objects.bindings]]
+name = "LIVE_STREAM"
+class_name = "LiveStream"
+
+[[migrations]]
+tag = "live-stream-v1"
+new_sqlite_classes = ["LiveStream"]
